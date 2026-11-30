@@ -2142,5 +2142,11 @@
   });
 })();
 </script>
+<!-- Contor anonim de vizite: fara cookie-uri sau identificatori -->
+<script>
+if (!navigator.webdriver && location.hostname === 'ilielascu.de') {
+  fetch('https://radiosix-analytics.bzrmmsrmft.workers.dev/hit', { method: 'POST', body: 'radiosix', credentials: 'omit', keepalive: true }).catch(function () {});
+}
+</script>
 </body>
 </html>

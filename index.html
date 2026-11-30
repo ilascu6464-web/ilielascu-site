@@ -1232,5 +1232,11 @@ document.addEventListener('DOMContentLoaded', function() {
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('on'))close();});
 })();
 </script>
+<!-- Contor anonim de vizite: fara cookie-uri sau identificatori -->
+<script>
+if (!navigator.webdriver && location.hostname === 'ilielascu.de') {
+  fetch('https://radiosix-analytics.bzrmmsrmft.workers.dev/hit', { method: 'POST', body: 'home', credentials: 'omit', keepalive: true }).catch(function () {});
+}
+</script>
 </body>
 </html>
