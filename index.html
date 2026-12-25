@@ -21,9 +21,10 @@ a:hover{text-decoration:underline;color:#efd49b;}
 .wrapper{max-width:var(--maxw);margin:0 auto;padding:20px;position:relative;z-index:2;}
 .film-grain{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;opacity:0.04;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");}
 .hero{position:relative;width:100%;aspect-ratio:1920/426;border-bottom:1px solid var(--divider);background:#000 url('assets/banner.webp?v=202609081000') center center/cover no-repeat;overflow:hidden;mask-image:linear-gradient(to bottom,black 85%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,black 85%,transparent 100%);}
+.hero .hero-records-logo{position:absolute;left:68.75%;top:34.27%;width:7.60%;height:auto;aspect-ratio:1/1;display:block;background:#080808;object-fit:contain;}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,0)0%,rgba(255,255,255,.08)50%,rgba(255,255,255,0)100%);transform:translateX(-120%) rotate(5deg);animation:shine 8s ease-in-out infinite;pointer-events:none;}
 .brand-intro{position:relative;display:flex;justify-content:center;align-items:center;padding:18px 20px 8px;background:#050505;border-bottom:1px solid rgba(200,159,85,.18);}
-.brand-intro video{display:block;width:clamp(156px,25.2vw,276px);aspect-ratio:1/1;object-fit:contain;}
+.brand-intro .records-logo{display:block;width:clamp(156px,25.2vw,276px);height:auto;aspect-ratio:1/1;object-fit:contain;}
 .contact-row{display:flex;justify-content:flex-end;max-width:var(--maxw);margin:0 auto;padding:14px 20px 0;}
 .brand-intro .contact-row{position:absolute;right:clamp(14px,8vw,140px);top:50%;transform:translateY(-50%);margin:0;padding:0;}
 .contact-row a{display:inline-flex;align-items:center;gap:9px;padding:7px 12px 7px 7px;border:1px solid rgba(200,159,85,.34);border-radius:999px;background:rgba(20,25,35,.72);color:var(--gold);opacity:.9;transition:opacity .3s,background .3s,border-color .3s;}
@@ -174,17 +175,17 @@ document.addEventListener('DOMContentLoaded', function() {
 </head>
 <body>
 <div class="film-grain"></div>
-<header class="hero" role="banner"></header>
-<section class="brand-intro" aria-label="iLasRoom AI Creative Studio">
+<header class="hero" role="banner">
+  <img class="hero-records-logo" src="assets/ilasroomai-records-blue.webp?v=202612250716" alt="" width="1254" height="1254">
+</header>
+<section class="brand-intro" aria-label="iLasRoomAI Records">
   <div class="radiosix-row">
     <a href="radiosix.html" target="_blank" aria-label="RadioSIX Live Player">
       <img src="assets/radiosix_logo.png?v=202608060625" alt="RadioSIX Icon">
       <span>RadioSIX</span>
     </a>
   </div>
-  <video autoplay loop muted playsinline preload="metadata" aria-label="iLasRoom AI Creative Studio animated logo">
-    <source src="assets/ilasroom-ai-creative-studio.mp4?v=202608031410" type="video/mp4">
-  </video>
+  <img class="records-logo" src="assets/ilasroomai-records-blue.webp?v=202612250716" alt="iLasRoomAI Records" width="1254" height="1254">
   <div class="contact-row">
     <a id="mailto-link" href="#" aria-label="Contact prin e-mail">
       <img src="assets/mailto.webp" alt="" width="44" height="44">
